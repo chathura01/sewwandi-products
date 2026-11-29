@@ -22,7 +22,7 @@ const values = [
   },
   {
     title: "Steady quality",
-    text: "Whether the pack is 50g for a home or 400g for a busy shop, the spice inside should taste the same.",
+    text: "Whether the pack is 50g for a home or 1kg for a busy shop, the spice inside should taste the same.",
   },
 ];
 
