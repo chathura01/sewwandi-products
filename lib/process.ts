@@ -4,7 +4,7 @@ export const processSteps = [
     title: "Select raw materials",
     summary: "We buy only good, carefully selected spices.",
     description:
-      "Every batch begins with chosen raw materials. We inspect chilli, turmeric, pepper, coriander and other spices for colour, aroma, dryness and cleanliness before they enter our facility in Bogolla.",
+      "Every batch begins with chosen raw materials. We inspect chilli, turmeric, pepper, coriander and other spices for colour, aroma, dryness and cleanliness before they enter our facility.",
     image: "/images/process/step-select.jpg",
     alt: "A Sewwandi worker selecting dried chillies from sacks of raw spices",
     position: "object-center",
@@ -34,7 +34,7 @@ export const processSteps = [
     title: "Packaging",
     summary: "Sealed in household and shop sizes.",
     description:
-      "Finished goods are packed in the sizes kitchens and shops use — from 50g household pouches to 400g and 1kg for busy counters. Packs are sealed to protect aroma until they reach the shelf.",
+      "Finished goods are packed in the sizes kitchens and shops use — from 50g household pouches to 1kg for busy counters. Packs are sealed to protect aroma until they reach the shelf.",
     image: "/images/process/step-pack.jpg",
     alt: "A Sewwandi worker packing coffee, chilli powder and turmeric pouches",
     position: "object-center",

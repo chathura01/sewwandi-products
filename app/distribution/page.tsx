@@ -24,7 +24,7 @@ const channels = [
   },
   {
     title: "Hotels and catering",
-    text: "We will also supply our spices to hotels and catering kitchens. If you cook for guests, events or a restaurant service, Sewwandi can provide consistent packs in the sizes your kitchen needs.",
+    text: "We will also supply our spices to hotels and catering kitchens. If you cook for guests, events or a restaurant service, Sewwandi Products can provide consistent packs in the sizes your kitchen needs.",
     image: "/images/distribution/hotels-kitchen.jpg",
     alt: "A hotel chef cooking with Sewwandi chilli, turmeric and curry powder",
   },
