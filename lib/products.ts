@@ -300,7 +300,7 @@ export const products: Product[] = [
     category: "Pantry & drinks",
     description:
       "A natural ginger and coriander drink mix. Brewed as a warm cup for everyday sipping — 100% natural.",
-    ingredients: ["Ginger", "Coriander", "Black pepper"],
+    ingredients: ["Ginger", "Coriander"],
     sizes: ["100g"],
     shownSize: "100g",
     availability: "In stock",
