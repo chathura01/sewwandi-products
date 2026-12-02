@@ -4,8 +4,6 @@ import { notFound } from "next/navigation";
 import PackShot from "@/components/PackShot";
 import { getProduct, products } from "@/lib/products";
 
-export const dynamicParams = false;
-
 export async function generateStaticParams() {
   return products.map((product) => ({ slug: product.slug }));
 }

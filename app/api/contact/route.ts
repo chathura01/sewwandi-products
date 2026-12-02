@@ -1,8 +1,6 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 
-export const runtime = "nodejs";
-
 const MESSAGE_LIMIT = 4000;
 
 function line(value: unknown, max = 200) {
